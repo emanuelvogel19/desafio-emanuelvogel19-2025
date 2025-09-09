@@ -78,7 +78,7 @@ describe('Abrigo de Animais', () => {
 
   test('Loco é adotado se a pessoa tiver todos os brinquedos, sem se importar com a ordem, e tiver outro animal', () => {
   const resultado = new AbrigoAnimais().encontraPessoas(
-    'RATO,BOLA,SKATE', // Corrigido: sem duplicatas e na ordem para Rex
+    'RATO,BOLA,SKATE',
     'RATO,NOVELO', 
     'Rex,Loco'
   );
